@@ -1,0 +1,6 @@
+{
+  "name": "RPT // Relational Perspective Training",
+  "description": "Cognitive flexibility, Fronto-Parietal Network spatial mapping, and spontaneous perspective-taking trainer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
